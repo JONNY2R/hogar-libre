@@ -1,5 +1,5 @@
 const SHEET_NAME = "Leads";
-const EXPECTED_SECRET = "cambia-este-secreto";
+const EXPECTED_SECRET = "hogar-libre-2026";
 
 function doPost(e) {
   try {
