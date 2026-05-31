@@ -1,0 +1,26 @@
+<svg width="900" height="900" viewBox="0 0 900 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="900" height="900" fill="#101010"/>
+  <g transform="translate(235 185)">
+    <path d="M220 42L320 92V260L220 224V42Z" fill="#D7A63D"/>
+    <path d="M188 76L220 42V224L188 244V76Z" fill="#D7A63D"/>
+    <path d="M200 92V221" stroke="#101010" stroke-width="10"/>
+    <path d="M226 84V226" stroke="#101010" stroke-width="10"/>
+    <path d="M252 96V236" stroke="#101010" stroke-width="10"/>
+    <path d="M92 230L188 195V340L92 367V230Z" fill="#806D44"/>
+    <path d="M110 250H130V270H110V250ZM145 239H165V259H145V239ZM110 293H130V313H110V293ZM145 282H165V302H145V282ZM110 336H130V356H110V336ZM145 325H165V345H145V325Z" fill="#101010"/>
+    <path d="M320 162L454 222V378L320 330V162Z" fill="#806D44"/>
+    <path d="M342 197L443 244" stroke="#101010" stroke-width="12"/>
+    <path d="M342 238L443 285" stroke="#101010" stroke-width="12"/>
+    <path d="M342 279L443 326" stroke="#101010" stroke-width="12"/>
+    <path d="M158 370L235 303L318 370H276L236 337L197 370H158Z" fill="#D7A63D"/>
+    <path d="M260 363L343 291L503 417H430L343 351L308 381L260 363Z" fill="#D7A63D"/>
+    <path d="M35 424L142 326L244 424H191L142 380L92 424H35Z" fill="#D7A63D"/>
+    <path d="M205 424H329L371 459H164L205 424Z" fill="#D7A63D"/>
+    <path d="M136 407H154V425H136V407ZM160 407H178V425H160V407ZM136 431H154V449H136V431ZM160 431H178V449H160V431Z" fill="#101010"/>
+    <path d="M282 370H302V390H282V370ZM306 370H326V390H306V370ZM282 395H302V415H282V395ZM306 395H326V415H306V395Z" fill="#101010"/>
+    <path d="M360 421H378V439H360V421ZM384 421H402V439H384V421ZM360 445H378V463H360V445ZM384 445H402V463H384V445Z" fill="#101010"/>
+  </g>
+  <text x="450" y="680" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="58" letter-spacing="20" fill="#D7A63D">HOGAR LIBRE</text>
+  <line x1="215" y1="745" x2="685" y2="745" stroke="#D7A63D" stroke-width="3"/>
+  <text x="450" y="736" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="29" letter-spacing="17" fill="#D7A63D">CONSORCIO INMOBILIARIO</text>
+</svg>
